@@ -1,1 +1,1 @@
-Its footer section!
+Copyright and Last updated details (automatic - using JS).
