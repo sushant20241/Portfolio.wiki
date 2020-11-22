@@ -1,6 +1,6 @@
 # ABOUT
 * [ ] Header tag
-  * [ ] Add icon for Page **User N🈴me**
+  * [x] Add icon for Page **User N🈴me**
   * [ ] background image (HERO image) ➡️ 
   * [ ] Page theme using [Palleton](http://paletton.com/#uid=1000u0kllllaFw0g0qFqFg0w0aF)
 
